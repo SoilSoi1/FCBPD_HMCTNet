@@ -7,7 +7,6 @@ from pathlib import Path
 GROUPS = {
     "table3": [
         "resnet50_scratch",
-        "efficientnet_b0_scratch",
         "mobilenet_v3_large_scratch",
         "convnext_tiny_scratch",
         "swin_t_scratch",
@@ -42,7 +41,6 @@ GROUPS = {
 
 DISPLAY_NAMES = {
     "resnet50_scratch": "ResNet-50",
-    "efficientnet_b0_scratch": "EfficientNet-B0",
     "mobilenet_v3_large_scratch": "MobileNetV3-Large",
     "convnext_tiny_scratch": "ConvNeXt-Tiny",
     "swin_t_scratch": "Swin-T",
